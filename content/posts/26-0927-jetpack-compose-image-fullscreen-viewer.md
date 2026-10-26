@@ -11,7 +11,7 @@ comments: true
 hidden: false
 
 tags:
-  - 'jetpack compose'
+  - Jetpack-Compose
   - image-viewer
   - architecture
   - performance
